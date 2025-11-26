@@ -1,0 +1,66 @@
+# ===================================================================
+# Photolize Automation Platform - .gitignore
+# ===================================================================
+
+# 環境変数（機密情報を含む）
+.env
+.env.local
+.env.production
+.env.*.local
+
+# バックアップファイル
+backups/
+*.sql
+*.sql.gz
+*.tar.gz
+*.backup
+
+# ログファイル
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# データディレクトリ
+data/
+postgres_data/
+
+# Docker関連
+docker-compose.override.yml
+
+# OS固有ファイル
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# エディタ設定
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# 一時ファイル
+tmp/
+temp/
+*.tmp
+*.bak
+
+# SSL証明書（プライベートキー）
+*.key
+*.pem
+*.crt
+*.csr
+
+# その他
+node_modules/
+.cache/
+
+# ===================================================================
+# 注意:
+# - .envファイルは絶対にコミットしないでください
+# - バックアップファイルも機密情報を含む可能性があります
+# - SSL証明書のプライベートキーは外部に漏らさないでください
+# ===================================================================
